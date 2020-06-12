@@ -1,1 +1,1 @@
-Welcome to the MaxBot wiki!
+Please see the Welcome to MaxBot page.
